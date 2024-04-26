@@ -1,3 +1,3 @@
 Welcome to the controllerShowEditor wiki!
 
-[[Notes][notes]]
+[[Notes|Notes]]
