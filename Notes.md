@@ -6,11 +6,49 @@ Each show is defined in a show file.
         "name":"name of the show",
         "scenes":[
           {
-            "name":"name of the scene"
+            "name":"ambient",
+            "type":"ambient",
+            "audio":"000.wav"
+          },
+          {
+            "name":"Scene 1",
+            "type":"triggerable",
+            "audio":"001.wav",
+            "triggers":[
+              {
+                "controller":{
+                  "id":"device01",
+                  "input":1
+                }
+              }
+            ]
+          }
+        ],
+        "devices":[
+          {
+            "type":"controller",
+            "name":"ProtoPropDuo",
+            "id":"device0",
+            "inputs":[
+              {
+                "position":1,
+                "type":"digital"
+              }
+            ],
+            "outputs":[
+              {
+                "position":1,
+                "type":"variable"
+              },
+              {
+                "position":2,
+                "type":"variable"
+              }
+            ]
           }
         ]
       }
     }
 
 ## Scenes
-Each scene defines details about the current. The order that scenes are represented in the `scenes` array in the `show` object i significant. The first scene is index 0; the **ambient** scene. Each subsequent scene is a triggered scene corresponding the controller's input definition. The scene at index 1 corresponds to the controller's input #1.
+A scene defines the details about a section of the show.
