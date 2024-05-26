@@ -1,0 +1,1 @@
+The `wxWidgets` build system is based on this project: https://github.com/lszl84/wx_cmake_fetchcontent_template
